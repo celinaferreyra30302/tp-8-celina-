@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  background-color: #b6f26a;
+  font-family: Arial, sans-serif;
+}
+
+/* Contenedor en grilla */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 300px);
+  grid-template-rows: repeat(2, 200px);
+  gap: 40px;
+  justify-content: center;
+  align-content: center;
+  height: 100vh;
+}
+
+/* Cajas */
+.box {
+  background-color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Título */
+.title h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+/* Texto */
+.text p {
+  color: #333;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* Imagen */
+.box img {
+  width: 80px;
+}
